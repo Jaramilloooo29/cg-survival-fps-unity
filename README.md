@@ -1,101 +1,101 @@
-# PROYECTO-FINAL-CG-SEMESTRE-2026-2
+# Proyecto Final: Survival — Computación Gráfica (2026-2)
 
-================================================================================
-UNIVERSIDAD NACIONAL AUTÓNOMA DE MÉXICO
-FACULTAD DE INGENIERÍA
-Materia: Computación Gráfica e Interacción Humano-Computadora (1590)
-Grupo: 4
-Semestre: 2026-2
-================================================================================
-                    MANUAL DE USUARIO Y GUÍA DE INSTALACIÓN
-                            "PROYECTO FINAL: SURVIVAL"
-================================================================================
+> **Universidad Nacional Autónoma de México · Facultad de Ingeniería**  
+> **Materia:** Computación Gráfica e Interacción Humano-Computadora (1590) · **Grupo:** 4  
+> **Profesor:** Ing. José Ramón Pérez Athié · **Semestre:** 2026-2
 
-1. DESCRIPCIÓN GENERAL DEL JUEGO
---------------------------------------------------------------------------------
-Este videojuego es un sistema gráfico interactivo tridimensional bajo la categoría
-de entretenimiento, específicamente un shooter en primera persona (FPS) de 
-supervivencia zombi por oleadas/rondas. El entorno virtual sitúa al usuario en un 
-escenario urbano nocturno inspirado de manera directa en la iconografía, 
-arquitectura y elementos de la cultura popular mexicana (como tiendas locales, 
-puestos de comida y elementos decorativos interactivos).
+Videojuego interactivo 3D de supervivencia zombi por oleadas en primera persona (FPS), ambientado en un entorno urbano nocturno inspirado en la arquitectura, iconografía y cultura popular mexicana. Implementa el pipeline gráfico completo en Unity con iluminación mixta (*Lightmap Baking* + linterna dinámica), *Occlusion Culling*, animaciones jerárquicas y procedurales, economía progresiva y cinemática de escape.
 
-El objetivo es resistir hordas de enemigos con dificultad, velocidad y salud 
-escaladas dinámicamente en cada ronda, acumulando puntos económicos para adquirir 
-mejoras de daño y activar la cinemática del escape final.
+---
 
-2. REQUISITOS MÍNIMOS DEL SISTEMA
---------------------------------------------------------------------------------
-Para garantizar un rendimiento óptimo de cuadros por segundo (FPS) y la correcta 
-ejecución del pipeline de renderizado e iluminación, se sugieren las siguientes 
-especificaciones de hardware:
-* Sistema Operativo: Windows 10 / 11 de 64 bits.
-* Procesador: Intel Core i3 / AMD Ryzen 3 o superior.
-* Memoria RAM: 4 GB mínimos disponibles.
-* Gráficos: Tarjeta dedicada o gráficos integrados compatibles con OpenGL 3.0 
-  o superior (Soporte nativo para sombreadores y mapas de texturas PBR).
-* Almacenamiento: 500 MB de espacio libre en disco.
+## Accesos rápidos
 
-3. INSTRUCCIONES DE INSTALACIÓN
---------------------------------------------------------------------------------
-El proyecto se distribuye mediante un paquete instalador portable automatizado:
-1. Ejecute el archivo instalador "Instalador_Proyecto_Final.exe".
-2. Siga las instrucciones del asistente de InstallForge para seleccionar la 
-   ruta de destino en su equipo local.
-3. El instalador extraerá de forma automática el archivo ejecutable principal 
-   junto con las dependencias críticas de texturas y el motor (incluyendo la 
-   carpeta "MonoBleedingEdge" y los datos gráficos necesarios).
-4. Una vez concluido el proceso, acceda al directorio seleccionado y ejecute 
-   el archivo de aplicación del juego.
+| Recurso | Descripción | Enlace |
+| :--- | :--- | :--- |
+| **Juego y proyecto Unity** | Instalador, ejecutable y proyecto fuente en Unity (Google Drive) | [Abrir carpeta en Drive](https://drive.google.com/drive/folders/1TmVMfdEieurFquRBFX-ZS-y0Jb9cN8DU?usp=sharing) |
+| **Video explicativo** | Demostración y explicación técnica del proyecto | [Ver video en Drive](https://drive.google.com/file/d/1WBhJvodYCyPQ0j9fLIJJbDnwwhJGaqYP/view?usp=drive_link) |
+| **Reporte técnico (ES)** | Documentación completa en español (35 págs.) | [`docs/reportes/proyecto-final-es.pdf`](docs/reportes/proyecto-final-es.pdf) |
+| **Final Report (EN)** | Documentación completa en inglés (35 págs.) | [`docs/reportes/final-project-en.pdf`](docs/reportes/final-project-en.pdf) |
 
-4. MAPA DE CONTROLES COMPLETO
---------------------------------------------------------------------------------
-La interfaz humano-computadora está configurada bajo los estándares de la 
-industria para garantizar una respuesta fluida e intuitiva:
+---
 
-* [ W ] [ A ] [ S ] [ D ] : Desplazamiento espacial relativo del jugador (Caminar).
-* [ SHIFT IZQUIERDO ]    : Esprintar / Correr (Consume barra de estamina).
-* [ ESPACIO ]            : Saltar (Sujeto a gravedad acumulativa por código).
-* [ MOVIMIENTO MOUSE ]   : Control de la línea de visión / Rotación de la cámara.
-* [ CLICK IZQUIERDO ]    : Disparar arma táctica (Mecánica de Hitscan).
-* [ R ]                  : Recargar munición (Cálculo estricto de inventario).
-* [ F ]                  : Encender / Apagar linterna táctica acoplada al arma.
-* [ E ]                  : Interactuar con el entorno urbano (Comprar mejoras en la 
-                           máquina de Perks "Double Tap" o activar la pared de peaje 
-                           para el escape final).
+## Estructura del repositorio
 
-5. MECÁNICAS PRINCIPALES Y CONSEJOS DE SUPERVIVENCIA
---------------------------------------------------------------------------------
-* Sistema de Estamina: Evite agotar la barra de estamina por completo; si llega 
-  a cero, se activará un enfriamiento severo que le impedirá correr temporalmente.
-* Economía Inflacionaria: La máquina de Perks duplica permanentemente el daño de 
-  su armamento básico (Double Tap), pero duplica su costo tras cada uso para 
-  limitar la acumulación de recursos. Trabaje su puntería para optimizar gastos.
-* Bonificaciones Aleatorias: Los zombis tienen una probabilidad condicional de 
-  soltar potenciadores físicos al morir. Camine sobre ellos para rellenar de 
-  golpe su munición o activar multiplicadores de puntos dobles.
-* Condiciones de Fin de Partida:
-  - DERROTA: Si la barra de salud llega a cero, el juego se detiene y se activa 
-    una caída procedural de cámara simulando el colapso del personaje.
-  - VICTORIA: Ahorre la cuota máxima exigida por la pared de peaje final y 
-    presione [E] para limpiar el mapa y activar la cinemática de escape en metro.
+```text
+PROYECTO-FINAL-CG-SEMESTRE-2026-2/
+├── README.md                     # Guía general, controles, requisitos y créditos
+├── docs/
+│   ├── README.md                 # Índice y resumen técnico de los reportes
+│   └── reportes/
+│       ├── proyecto-final-es.pdf # Reporte final en español
+│       └── final-project-en.pdf  # Reporte final en inglés
+├── recursos/
+│   ├── README.md                 # Guía de descarga e instalación desde Google Drive
+│   ├── archivos-proyecto.txt     # Enlace al instalador, ejecutable y proyecto Unity
+│   └── video-explicativo.txt     # Enlace al video demostrativo
+└── media/                        # Capturas y material visual del proyecto
+```
 
-6. DECLARACIÓN DE INTENCIONES (DISCLAIMER ACADÉMICO)
---------------------------------------------------------------------------------
-Este software ha sido desarrollado con fines estrictamente educativos, académicos 
-y sin fines de lucro para la Facultad de Ingeniería de la UNAM. El diseño toma 
-como referencia empírica mecánicas de la industria del entretenimiento y recursos 
-decorativos de la cultura popular mexicana única y exclusivamente como ejercicio 
-práctico de programación de gráficos, animación e iluminación en tiempo real, 
-furgiendo como alivio cómico y sin intenciones ideológicas o comerciales de lucro.
+---
 
-7. EQUIPO DE DESARROLLO (INTEGRANTES)
---------------------------------------------------------------------------------
-* Arroyo Solano Víctor Julian - No. Cuenta: 423529834
-* Hernández Cruz Carlos Iván - No. Cuenta: 320075669
-* Martínez García Luis Ángel - No. Cuenta: 423035975
-* Rodriguez Jaramillo Alejandro - No. Cuenta: 320199866
+## Requisitos mínimos del sistema
 
-================================================================================
-Universidad Nacional Autónoma de México - Facultad de Ingeniería - Mayo de 2026
-================================================================================
+* **Sistema Operativo:** Windows 10 / 11 de 64 bits.
+* **Procesador:** Intel Core i3 / AMD Ryzen 3 o superior.
+* **Memoria RAM:** 4 GB mínimos disponibles.
+* **Gráficos:** GPU dedicada o integrada compatible con OpenGL 3.0 o superior (soporte de *shaders* y texturas PBR).
+* **Almacenamiento:** 500 MB de espacio libre en disco.
+
+---
+
+## Instalación rápida
+
+Para instrucciones detalladas sobre la descarga del proyecto completo y del instalador, consulta [`recursos/README.md`](recursos/README.md).
+
+1. Descarga el archivo `Instalador_Proyecto_Final.exe` desde la [carpeta de Google Drive](https://drive.google.com/drive/folders/1TmVMfdEieurFquRBFX-ZS-y0Jb9cN8DU?usp=sharing).
+2. Ejecuta el asistente de **InstallForge** y selecciona la ruta de instalación.
+3. El instalador extraerá automáticamente el ejecutable principal y las dependencias del motor (`MonoBleedingEdge` y datos gráficos).
+4. Abre la carpeta instalada y ejecuta la aplicación del juego.
+
+---
+
+## Mapa de controles
+
+| Entrada | Acción |
+| :--- | :--- |
+| `W` `A` `S` `D` | Desplazamiento espacial del jugador (caminar) |
+| `Shift Izquierdo` | Esprintar / correr (consume barra de estamina) |
+| `Espacio` | Saltar (gravedad acumulativa por código) |
+| `Movimiento del Mouse` | Control de cámara / línea de visión |
+| `Clic Izquierdo` | Disparar arma táctica (mecánica *Hitscan*) |
+| `R` | Recargar munición (gestión estricta de inventario) |
+| `F` | Encender / apagar linterna táctica acoplada al arma |
+| `E` | Interactuar con el entorno (comprar *Perk* "Double Tap" o pagar peaje de escape) |
+
+---
+
+## Mecánicas principales
+
+* **Sistema de estamina:** Agotar por completo la barra activa un enfriamiento penalizado que impide correr temporalmente.
+* **Economía inflacionaria:** La máquina de *Perks* ("Double Tap") duplica de forma permanente el daño del arma, pero duplica su costo después de cada compra.
+* **Bonificaciones aleatorias:** Al eliminar enemigos existe probabilidad condicional de soltar potenciadores físicos (munición al máximo o multiplicador de puntos dobles).
+* **Condiciones de fin de partida:**
+  * **Derrota:** Al llegar la salud a cero se detiene la partida y se activa una caída procedural de cámara.
+  * **Victoria:** Al reunir la cuota requerida en la pared de peaje final y presionar `E`, se limpia el mapa y se activa la cinemática de escape en metro.
+
+---
+
+## Equipo de desarrollo
+
+| Integrante | Número de cuenta |
+| :--- | :---: |
+| Arroyo Solano Víctor Julian | `423529834` |
+| Hernández Cruz Carlos Iván | `320075669` |
+| Martínez García Luis Ángel | `423035975` |
+| Rodríguez Jaramillo Alejandro | `320199866` |
+
+---
+
+## Declaración académica
+
+Software desarrollado con fines estrictamente educativos, académicos y sin fines de lucro para la Facultad de Ingeniería de la UNAM (mayo de 2026). Las mecánicas y elementos de cultura popular mexicana se emplean exclusivamente como ejercicio práctico de computación gráfica, animación e iluminación en tiempo real, fungiendo como alivio cómico y sin intención comercial o ideológica.
