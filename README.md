@@ -8,6 +8,16 @@ Videojuego interactivo 3D de supervivencia zombi por oleadas en primera persona 
 
 ---
 
+## Galería del juego
+
+![Escenario urbano nocturno](media/captura-01.png)
+
+| Combate e iluminación dinámica | Entorno interactivo y mecánicas |
+| :---: | :---: |
+| ![Combate contra la horda](media/captura-02.png) | ![Entorno y mejoras](media/captura-03.png) |
+
+---
+
 ## Accesos rápidos
 
 | Recurso | Descripción | Enlace |
@@ -23,7 +33,7 @@ Videojuego interactivo 3D de supervivencia zombi por oleadas en primera persona 
 
 ```text
 PROYECTO-FINAL-CG-SEMESTRE-2026-2/
-├── README.md                     # Guía general, controles, requisitos y créditos
+├── README.md                     # Guía general, galería, controles, requisitos y créditos
 ├── docs/
 │   ├── README.md                 # Índice y resumen técnico de los reportes
 │   └── reportes/
@@ -33,7 +43,10 @@ PROYECTO-FINAL-CG-SEMESTRE-2026-2/
 │   ├── README.md                 # Guía de descarga e instalación desde Google Drive
 │   ├── archivos-proyecto.txt     # Enlace al instalador, ejecutable y proyecto Unity
 │   └── video-explicativo.txt     # Enlace al video demostrativo
-└── media/                        # Capturas y material visual del proyecto
+└── media/
+    ├── captura-01.png            # Vista principal del entorno nocturno
+    ├── captura-02.png            # Combate e iluminación dinámica
+    └── captura-03.png            # Entorno interactivo y mecánicas
 ```
 
 ---
